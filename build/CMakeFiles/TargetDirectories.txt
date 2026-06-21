@@ -1,2 +1,0 @@
-/home/aadharsh/Aadharsh/Soliton/ZephyrRTOS/ZephyrProject/modules/aadharsh_push_btn/build/CMakeFiles/edit_cache.dir
-/home/aadharsh/Aadharsh/Soliton/ZephyrRTOS/ZephyrProject/modules/aadharsh_push_btn/build/CMakeFiles/rebuild_cache.dir
