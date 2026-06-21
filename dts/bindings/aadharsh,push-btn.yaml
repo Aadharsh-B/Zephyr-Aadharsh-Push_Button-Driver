@@ -1,0 +1,7 @@
+description: |
+  What happens if you press a BUTTON?
+  Aadharsh's Push Button module to the rescue!
+
+compatible: "aadharsh,push-btn"
+
+include: gpio-keys.yaml

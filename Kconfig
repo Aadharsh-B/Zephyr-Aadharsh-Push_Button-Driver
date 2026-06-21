@@ -1,0 +1,8 @@
+menuconfig AADHARSH_PUSH_BUTTON
+    bool "Enable the driver library for the Aadharsh"
+    default y
+    # depends on DT_HAS_AADHARSH_PUSH_BTN_ENABLED
+    select GPIO
+    help
+        Helper functions for controlling the Push Buttons.
+        Features include, nothing bro! TS Just a DEMO.

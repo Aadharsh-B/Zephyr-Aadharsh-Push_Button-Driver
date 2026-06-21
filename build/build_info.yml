@@ -1,0 +1,5 @@
+west:
+  command: /home/aadharsh/Aadharsh/Soliton/ZephyrRTOS/ZephyrProject/.venv/bin/west
+    build -p always -b esp32_devkitc/esp32/procpu -- -DZEPHYR_MODULES=/home/aadharsh/Aadharsh/Soliton/ZephyrRTOS/ZephyrProject/modules/aadharsh_drivers
+  topdir: /home/aadharsh/Aadharsh/Soliton/ZephyrRTOS/ZephyrProject
+  version: 1.5.0
